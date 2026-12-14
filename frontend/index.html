@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="NEMESIS Web Acquisition Engine">
+  <title>NEMESIS | Web Acquisition Engine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="mark">N</span><strong>NEMESIS</strong><small>WEB ACQUISITION ENGINE</small></div>
+    <span class="status"><i></i> LOCAL DASHBOARD</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">UGANDA MARKET · ACQUISITION OPERATIONS</p>
+      <h1>Find the gap.<br><em>Build the solution.</em></h1>
+      <p class="sub">Research businesses, qualify website opportunities, prepare tailored previews and manage outreach drafts.</p>
+    </section>
+    <section class="metrics">
+      <article><small>TOTAL PROSPECTS</small><strong id="total">—</strong></article>
+      <article><small>QUALIFIED</small><strong id="qualified">—</strong></article>
+      <article><small>PREVIEWED</small><strong id="previewed">—</strong></article>
+      <article><small>OUTREACH SENT</small><strong>0</strong></article>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><p class="eyebrow">PIPELINE</p><h2>Business prospects</h2></div><button id="refresh">Refresh</button></div>
+      <form id="prospect-form">
+        <input name="business_name" placeholder="Business name *" required>
+        <input name="category" placeholder="Category">
+        <input name="location" placeholder="Town / district" value="Uganda">
+        <input name="website_url" placeholder="Website URL (if any)">
+        <input name="contact_email" type="email" placeholder="Public business email">
+        <input name="source_url" placeholder="Source URL">
+        <textarea name="online_presence_notes" placeholder="Verified facts and website opportunity notes"></textarea>
+        <button type="submit">Add prospect</button>
+      </form>
+      <p id="notice" role="status">Set the API URL in app.js to connect the database.</p>
+      <div class="table-wrap"><table><thead><tr><th>BUSINESS</th><th>LOCATION</th><th>WEBSITE</th><th>STATUS</th><th>SCORE</th></tr></thead><tbody id="rows"><tr><td colspan="5">No API connection yet. Manual preview mode is available after configuration.</td></tr></tbody></table></div>
+    </section>
+    <section class="footnote">OUTREACH IS DRAFT-ONLY. Verify business facts and contact details. No message is sent automatically.</section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
